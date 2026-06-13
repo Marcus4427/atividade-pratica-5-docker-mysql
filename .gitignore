@@ -1,0 +1,7 @@
+# Dados locais do MySQL gerados pelo volume
+api/db/dados-mysql/
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
